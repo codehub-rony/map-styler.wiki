@@ -1,6 +1,8 @@
 Outline
 
-### Application
+### Data providers
+geoJSON
+OGC Tiles
 
 ### Examples
 
