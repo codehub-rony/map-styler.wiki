@@ -2,7 +2,9 @@ Outline
 
 ### Data providers
 - geoJSON
-- OGC Tiles
+- OGC API - Tiles
+- OGC API - Features
+- Maptiler geoJSON
 
 ### Examples
 
