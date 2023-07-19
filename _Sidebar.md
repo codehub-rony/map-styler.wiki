@@ -1,7 +1,7 @@
 Outline
 
-# Supported data sources
+### Supported data sources
 
-# Examples
+### Examples
 
 [OpenLayers](https://github.com/codehub-rony/map-styler/wiki/Using-your-style-in-OpenLayers)
