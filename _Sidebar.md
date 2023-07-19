@@ -1,8 +1,8 @@
 Outline
 
 ### Data providers
-geoJSON
-OGC Tiles
+- geoJSON
+- OGC Tiles
 
 ### Examples
 
