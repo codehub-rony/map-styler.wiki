@@ -1,6 +1,6 @@
 Outline
 
-### Supported data sources
+### Application
 
 ### Examples
 
