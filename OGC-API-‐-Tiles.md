@@ -1,5 +1,8 @@
-Currently in development
+
+The OGC VectorTile URL should be a tilejson url
+
+[TO DO] Write docs
 
 To include:
-- Vector tile layers can include mulitple vector_layers which are shown in the tilejson. Currently we don't support multi layered vector tiles due to implemetnation complexity. (include solution)
-- The tilejson has an attribute for geometry_type which defines the type of geomtries that are included in the vector layer. This geometry type is currently required for initializing the default style. This style is different for every geometry type. In some cases the geomtry type is missing and as a result the app will fail to load the vectortile. A possible solutions would be to detect a missing geometry_type in the tilejson and dynamically add additional input values. 
+- Only single layer vector tiles are supported 
+- The provided tilejson should include an attribute with `geometry_type`. In many cases the value is missing. Currently the app will give an error. It next version the user will be prompted to manually select the geometry type. 
